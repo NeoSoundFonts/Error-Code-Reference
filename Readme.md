@@ -23,6 +23,7 @@
 - 0x00000112 - Recorded samples via Amplifier, instead of Direct
 - 0x00000113 - Not enough samples for an instrument
 - 0x00000114 - Dual mono samples, should be converted to Mono
+- 0x00000115 - Sample with improper tunings
 - 0x000001F0 - Instrument sample stuck in sequences (e.g. Loops, Phrases) in the rendered audio (Instead of source code form)
 - 0x000001F1 - Stuck in chords in a sample (e.g. Rhodes® MK7)
 - 0x000001F2 - Sample Attack only, meaning they can only be used for attack portion of LA Synthesis
