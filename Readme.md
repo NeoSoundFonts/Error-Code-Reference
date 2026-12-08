@@ -119,7 +119,7 @@
 - 0x00000701 - Lower than minimal system requirements
 - 0x00000702 - Linux system (e.g. Mint, Ubuntu) is not installed
 - 0x00000711 - Bug in the program
-- 0x000007C1 - Source code of the program containing AI/LLM Generated code parts
+- 0x000007C1 - Source code of the program containing unreviewed AI/LLM Generated code parts
 - 0x000007D1 - Plugins are distributed/uploaded/published in VST2 form, after 2018-10-01. VST2 SDK is non-libre, and Steinberg dislicensed VST2 SDK for that.
 - 0x000007E1 - Doesn't support VST3 plugins directly (e.g. LMMS). You need to use a bridge (Kushview Element for example) for that.
 - 0x000007E2 - Doesn't support CLAP plugins directly (e.g. LMMS). You need to use a bridge (Kushview Element for example) for that.
@@ -139,7 +139,8 @@
 - 0x00020005 - Long time not tracking GitHub Issues, or reviewing Pull Requests
 - 0x00020006 - A member is busy for other works
 - 0x00020007 - All members are busy for other works
-- 0x000200F1 - Emotional conflict between organization members
+- 0x00020011 - Misuse features of correspond platform (e.g. Musical Artifacts)
+- 0x000200F1 - Emotional conflict between NeoSF2 members
 
 ## Links, Websites, and Hosts
 
