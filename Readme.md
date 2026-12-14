@@ -139,6 +139,7 @@
 - 0x00020005 - Long time not tracking GitHub Issues, or reviewing Pull Requests
 - 0x00020006 - A member is busy for other works
 - 0x00020007 - All members are busy for other works
+- 0x00020008 - A member is stressed to post-process multisamples
 - 0x00020011 - Misuse features of correspond platform (e.g. Musical Artifacts)
 - 0x000200F1 - Emotional conflict between NeoSF2 members
 
